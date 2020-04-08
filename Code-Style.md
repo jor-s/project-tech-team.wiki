@@ -53,24 +53,24 @@
 
 # Folder Structure
     .
-    ├── config
-    │   ├── middleware
+    ├── config/
+    │   ├── middleware/
     │   │   └── **/*.js
     │   └── **/*.js
-    ├── controllers
+    ├── controllers/
     │   └── **/*.js
-    ├── models
+    ├── models/
     │   └── **/*.js
-    ├── public
-    │   ├── img
-    │   ├── js
+    ├── public/
+    │   ├── img/
+    │   ├── js/
     │   │   └── *.js
-    │   └── stylesheets
+    │   └── stylesheets/
     │       └── *.css
-    ├── routes
+    ├── routes/
     │   └── *.js
-    ├── views
-    │   ├── partials
+    ├── views/
+    │   ├── partials/
     │   │   └── *.ejs
     │   └── *.ejs
     ├── .editorconfig
