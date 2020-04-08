@@ -8,5 +8,6 @@ Omdat we het over wachtwoorden hebben, mogen hashes in de database vanuit veilig
 
 ![fig1](https://user-images.githubusercontent.com/45426792/78803186-f89ce380-79be-11ea-8973-70a72a2e229a.JPG)
 
+
 ## Bronnen
 * Hoe werkt encryptie en hashing? (z.d.). Geraadpleegd op 8 april 2020, van https://www.byte.nl/kennisbank/onderhoud/gegevens-beveiligen-met-encryptie-en-hashing
