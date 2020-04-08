@@ -2,26 +2,26 @@
 
 ## [ESLint](https://eslint.org)
 ```json
-    "eslintIgnore": [
-        "*.ejs",
-        "node_modules/"
-    ],
-    "eslintConfig": {
-        "env": {
-        "browser": true,
-        "commonjs": true,
-        "es6": true,
-        "node": true
-        },
-        "extends": "eslint:recommended",
-        "globals": {
+"eslintIgnore": [
+    "*.ejs",
+    "node_modules/"
+],
+"eslintConfig": {
+    "env": {
+    "browser": true,
+    "commonjs": true,
+    "es6": true,
+    "node": true
+    },
+    "extends": "eslint:recommended",
+    "globals": {
         "Atomics": "readonly",
         "SharedArrayBuffer": "readonly"
-        },
-        "parserOptions": {
+    },
+    "parserOptions": {
         "ecmaVersion": 2018
-        },
-        "rules": {
+    },
+    "rules": {
         "indent": [
             "error",
             "tab"
@@ -35,20 +35,20 @@
             "error",
             "never"
         ]
-        }
     }
+}
 ```
 
 ## [Stylelint](https://stylelint.io)
 ```json
- 	"stylelint": {
-  		"extends": "stylelint-config-standard",
-  		"rules": {
-  			"indentation": "tab",
-  			"number-leading-zero": "never",
-  			"no-descending-specificity": null
-  		}
-  	}
+"stylelint": {
+    "extends": "stylelint-config-standard",
+    "rules": {
+        "indentation": "tab",
+        "number-leading-zero": "never",
+        "no-descending-specificity": null
+    }
+}
 ```
 
 # Folder Structure
