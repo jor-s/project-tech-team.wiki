@@ -1,43 +1,54 @@
 # Linters
 
 ## [ESLint](https://eslint.org)
-
 ```json
- "eslintIgnore": [
-    "*.ejs",
-    "node_modules/"
-  ],
-  "eslintConfig": {
-    "env": {
-      "browser": true,
-      "commonjs": true,
-      "es6": true,
-      "node": true
-    },
-    "extends": "eslint:recommended",
-    "globals": {
-      "Atomics": "readonly",
-      "SharedArrayBuffer": "readonly"
-    },
-    "parserOptions": {
-      "ecmaVersion": 2018
-    },
-    "rules": {
-      "indent": [
-        "error",
-        "tab"
-      ],
-      "quotes": [
-        "error",
-        "single"
-      ],
-      "no-var": "error",
-      "semi": [
-        "error",
-        "never"
-      ]
+    "eslintIgnore": [
+        "*.ejs",
+        "node_modules/"
+    ],
+    "eslintConfig": {
+        "env": {
+        "browser": true,
+        "commonjs": true,
+        "es6": true,
+        "node": true
+        },
+        "extends": "eslint:recommended",
+        "globals": {
+        "Atomics": "readonly",
+        "SharedArrayBuffer": "readonly"
+        },
+        "parserOptions": {
+        "ecmaVersion": 2018
+        },
+        "rules": {
+        "indent": [
+            "error",
+            "tab"
+        ],
+        "quotes": [
+            "error",
+            "single"
+        ],
+        "no-var": "error",
+        "semi": [
+            "error",
+            "never"
+        ]
+        }
     }
-  }
+```
+
+## [Stylelint](https://stylelint.io)
+```json
+ 	"stylelint": {
+  		"extends": "stylelint-config-standard",
+  		"rules": {
+  			"indentation": "tab",
+  			"number-leading-zero": "never",
+  			"no-descending-specificity": null
+  		}
+  	}
 ```
 
 # Folder Structure
@@ -70,6 +81,7 @@
     ├── LICENCE
     ├── package.json
     └── README.md
+
 
 # Database Model
 ```js
