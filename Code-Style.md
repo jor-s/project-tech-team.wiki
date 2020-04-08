@@ -70,3 +70,29 @@
     ├── LICENCE
     ├── package.json
     └── README.md
+
+# Database Model
+```js
+User = {
+	name: String,
+	email: String,
+	age: Number,
+	password: String,
+	date: String,
+	preferences: String,
+	hobby: Array,
+	picture: String,
+	pickupline: String,
+	likes: {
+		type: [Schema.Types.ObjectId],
+		ref: 'User',
+		autopopulate: true
+	},
+	dislikes: {
+		type: [Schema.Types.ObjectId],
+		ref: 'User',
+		autopopulate: true
+	}
+})
+```
+
