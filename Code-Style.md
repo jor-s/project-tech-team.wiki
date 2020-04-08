@@ -41,7 +41,6 @@
 ```
 
 # Folder Structure
-
     .
     ├── config
     │   ├── middleware
