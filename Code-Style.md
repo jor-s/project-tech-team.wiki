@@ -55,7 +55,7 @@
     .
     ├── config
     │   ├── middleware
-    │   │   └── **/*.css
+    │   │   └── **/*.js
     │   └── **/*.js
     ├── controllers
     │   └── **/*.js
