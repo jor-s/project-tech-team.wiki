@@ -6,5 +6,5 @@
   - [Database Model](Code-Style#Database-Model)
 - [Technical Research](Technical-Research)
   - [Password security and hashing](Technical-Research#Password-security-and-hashing)
-  - [Api](Technical-Research#Wat-is-een-API)
+  - [API](Technical-Research#API)
   - [Ratelimiter](Technical-Research#Ratelimiter)

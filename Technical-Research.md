@@ -14,9 +14,66 @@ Omdat we het over wachtwoorden hebben, mogen hashes in de database vanuit veilig
 ### Bronnen
 * Hoe werkt encryptie en hashing? (z.d.). Geraadpleegd op 8 april 2020, van https://www.byte.nl/kennisbank/onderhoud/gegevens-beveiligen-met-encryptie-en-hashing
 
-# Wat is een API
+# API
+## Wat is een API?
 
-API staat voor 'Application Programming Interface'. Een API bevat allerlei resources. Het kan afbeeldingen, tekst, data en nog meer bevatten. In onze project wil ik verbinding kunnen maken met een pickup-line API voor spicy pickup lines 🌶️. Na wat gegoogled te hebben, vond ik [deze website](https://pebble-pickup.herokuapp.com/). Een website.
+API staat voor 'Application Programming Interface'. Een API bevat allerlei resources. Het kan afbeeldingen, tekst, data en nog meer bevatten. In onze project wil ik verbinding kunnen maken met een pickup-line API voor spicy pickup lines 🌶️. Na wat gegoogled te hebben, vond ik [deze website](https://pebble-pickup.herokuapp.com/). Dit is een website waar pickup lines worden opgeslagen.
+
+## API implementeren in onze project
+
+Dit is hoe ik het heb gedaan:
+
+```javascript
+//if checkbox has been checked, connect to api to choose random pickupline
+	if (randomCheck) {
+		//make connection with API
+		fetch(api_url)
+			.then(function(response) {
+				// console.log(response)
+				return response.json()
+			})
+			.then(function(json) {
+				//taking the list of json pickuplines and putting them in a variable
+				let pickupLines = json
+				//here I choose which pickupline I want to use. the list consists out of an array so I picked an object within that array
+				//random picker for array
+				console.log('pickupline length is: ', pickupLines.length)
+				let randomLine = Math.floor(Math.random() * pickupLines.length - 1)
+				let myLine = pickupLines[randomLine]
+				//here I take the key value from the object. tweet is the pickupline from that object
+				let temp = myLine.tweet
+				console.log('pickupline is ', temp)
+
+				User.findOneAndUpdate({
+					_id: userId
+				}, {
+					$set: {
+						pickupline: temp,
+						name: name,
+						picture: filePath,
+						age: userAge,
+						preferences: userPreference,
+						hobby: userHobby
+					}
+				}, {
+					useFindAndModify: false
+				}, function(err) {
+					if (err) {
+						console.log('something went wrong when i tried to update: ', err)
+					} else {
+						console.log('account has been updated')
+					}
+				})
+				res.redirect('/profile')
+				return
+			})
+			.catch(function(err) {
+				if (err) {
+					console.log(err)
+				}
+			})
+```
+
 
 # Ratelimiter
 ## Wat is een ratelimiter?

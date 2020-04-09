@@ -10,3 +10,11 @@ Take time to decide the code style and standard that your team will adhere to du
 
 ### [Technical Research](Design-and-MVP)
 Document all the research and the technical decisions you've made with your team
+
+### Topics
+
+Jordy [API](Technical-Research#API), [Ratelimiter](Technical-Research#Ratelimiter)
+
+Giovanni 
+
+Chun
