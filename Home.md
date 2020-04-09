@@ -13,7 +13,7 @@ Document all the research and the technical decisions you've made with your team
 
 ### Topics
 
-Jordy :[API](Technical-Research#API), [Ratelimiter](Technical-Research#Ratelimiter)
+Jordy : [API](Technical-Research#API), [Ratelimiter](Technical-Research#Ratelimiter)
 
 Giovanni :
 
