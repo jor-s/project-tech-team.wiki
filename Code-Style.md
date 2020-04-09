@@ -73,7 +73,7 @@
     │   ├── partials/
     │   │   └── *.ejs
     │   └── *.ejs
-    ├── .editorconfig
+    ├── .editorconfig/
     ├── .env
     ├── .gitignore
     ├── app.js

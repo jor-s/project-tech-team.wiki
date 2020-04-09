@@ -6,4 +6,5 @@
   - [Database Model](Code-Style#Database-Model)
 - [Technical Research](Technical-Research)
   - [Password security and hashing](Technical-Research#Password-security-and-hashing)
-  - [Ratelimiter](https://github.com/sahitj001/project-tech-team/wiki/Ratelimiter)
+  - [Technical Research](Technical-Research#-Wat-is-een-API)# Wat is een API
+  - [Ratelimiter](Technical-Research#Ratelimiter)
