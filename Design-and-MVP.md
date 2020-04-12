@@ -24,8 +24,11 @@ Wij hebben als team ervoor gekozen om de app te creëeren vanaf scratch. Hierbij
 
 ## Design 
 ![style](https://user-images.githubusercontent.com/45426792/79072425-45dfc480-7ce1-11ea-8491-d99ad04ad846.png)
-![capture](https://cdn.discordapp.com/attachments/691640011765973065/698917206343286816/unknown.png)
-![Capture](https://user-images.githubusercontent.com/45426792/79072616-49c01680-7ce2-11ea-8d24-ee604678b511.JPG)
-![Capture2](https://user-images.githubusercontent.com/45426792/79072615-49278000-7ce2-11ea-8065-22d90f3c3fd9.JPG)
+![unknown](https://user-images.githubusercontent.com/45426792/79072920-dd461700-7ce3-11ea-9f11-9d0620b3e80c.png)
+![unknown (2)](https://user-images.githubusercontent.com/45426792/79072924-dfa87100-7ce3-11ea-88fc-31d5a17ad36d.png)
+![unknown (3)](https://user-images.githubusercontent.com/45426792/79072925-e0d99e00-7ce3-11ea-914e-864fd787a161.png)
+![unknown (4)](https://user-images.githubusercontent.com/45426792/79072926-e0d99e00-7ce3-11ea-9ab6-2bacdd79490c.png)
+![unknown (5)](https://user-images.githubusercontent.com/45426792/79072927-e1723480-7ce3-11ea-87b1-5290092fa0d1.png)
+![unknown (6)](https://user-images.githubusercontent.com/45426792/79072928-e20acb00-7ce3-11ea-96ee-3b3e1a68243e.png)
 
 
