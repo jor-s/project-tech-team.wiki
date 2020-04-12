@@ -16,3 +16,7 @@ Wij hebben als team ervoor gekozen om de app te creëeren vanaf scratch. Hierbij
 * Account info aanpassen
 * Foto uploaden
 * Liked en disliked users showen
+
+## Design 
+![style](https://user-images.githubusercontent.com/45426792/79072425-45dfc480-7ce1-11ea-8491-d99ad04ad846.png)
+
