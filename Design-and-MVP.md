@@ -28,6 +28,10 @@ Wij hebben als team ervoor gekozen om de app te creëeren vanaf scratch. Hierbij
 ![unknown (2)](https://user-images.githubusercontent.com/45426792/79072924-dfa87100-7ce3-11ea-88fc-31d5a17ad36d.png)
 ![unknown (3)](https://user-images.githubusercontent.com/45426792/79072925-e0d99e00-7ce3-11ea-914e-864fd787a161.png)
 ![unknown (4)](https://user-images.githubusercontent.com/45426792/79072926-e0d99e00-7ce3-11ea-9ab6-2bacdd79490c.png)
+![2](https://user-images.githubusercontent.com/10923626/79073044-9147a200-7ce4-11ea-9357-e46be6218323.png)
+![3](https://user-images.githubusercontent.com/10923626/79073039-8d1b8480-7ce4-11ea-881c-c58cefdb325f.png)
+![4](https://user-images.githubusercontent.com/10923626/79073043-8f7dde80-7ce4-11ea-9b86-d88a514a0486.png)
+
 ![unknown (5)](https://user-images.githubusercontent.com/45426792/79072927-e1723480-7ce3-11ea-87b1-5290092fa0d1.png)
 ![unknown (6)](https://user-images.githubusercontent.com/45426792/79072928-e20acb00-7ce3-11ea-96ee-3b3e1a68243e.png)
 
