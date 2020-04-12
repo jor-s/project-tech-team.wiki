@@ -17,6 +17,11 @@ Wij hebben als team ervoor gekozen om de app te creëeren vanaf scratch. Hierbij
 * Foto uploaden
 * Liked en disliked users showen
 
+## Job Story's
+* When I want to get to know someone online, I want to create a profile on the dating app and log in with it. So that I can comfortably create my user profile.
+* As a user of the dating site, I want to be able to tell other's my interests, so other users can get to know me better and result in better matches.
+* As a user I would like to be able to tell something about myself so that more people can get to know me.
+
 ## Design 
 ![style](https://user-images.githubusercontent.com/45426792/79072425-45dfc480-7ce1-11ea-8491-d99ad04ad846.png)
 
