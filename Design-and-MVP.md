@@ -2,7 +2,6 @@
 Wij hebben als team ervoor gekozen om de app te creëeren vanaf scratch. Hierbij zijn er meerdere functionaliteiten die er in moeten.
 
 ## Functionaliteiten
-
 * Express applicatie
 * PassportJS
 * Wachtwoord hashing en salting
@@ -16,6 +15,7 @@ Wij hebben als team ervoor gekozen om de app te creëeren vanaf scratch. Hierbij
 * Account info aanpassen
 * Foto uploaden
 * Liked en disliked users showen
+* Connect met een API en daar een pickup line vanuit kiezen
 
 ## Job Story's
 * When I want to get to know someone online, I want to create a profile on the dating app and log in with it. So that I can comfortably create my user profile.
