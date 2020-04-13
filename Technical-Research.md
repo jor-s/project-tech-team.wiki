@@ -124,7 +124,7 @@ fetch(api_url)
 	console.log('pickupline is ', temp)
 ```
 
-Ik heb de code opnieuw geschreven, omdat ik eers van [node-fetch](https://www.npmjs.com/package/node-fetch) gebruik maakte. Laurens had mij verteld dat er een standaard library was ingebouwd in NodeJS om data op te kunnen halen van een API. Gebruik maken van een package is dan overbodig.
+Ik heb de code opnieuw geschreven, omdat ik eerst van [node-fetch](https://www.npmjs.com/package/node-fetch) gebruik maakte. Laurens had mij verteld dat er een standaard library was ingebouwd in NodeJS om data op te kunnen halen van een API. Gebruik maken van een package is dan overbodig.
 
 Dit is hoe ik het heb gedaan:
 
