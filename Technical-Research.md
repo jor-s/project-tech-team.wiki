@@ -97,9 +97,34 @@ API staat voor 'Application Programming Interface'. Een API bevat allerlei resou
 
 ## Hoe pak ik data van een API?
 
-Je kan data krijgen door dit aan te vragen op de site. Dit kan op meerdere manieren. Je kan met [node-fetch](https://www.npmjs.com/package/node-fetch) werken maar daar moet je een package voor downloaden dan. NodeJS heeft een eigen library waarmee je een verbinding kan maken met een API. In dit geval heb ik dus deze library gebruikt, want een package gebruiken is dan overbodig.
+Je kan data krijgen door dit aan te vragen op de site. Dit kan op meerdere manieren. Je kan met [node-fetch](https://www.npmjs.com/package/node-fetch) werken maar daar moet je een package voor downloaden dan. NodeJS heeft een eigen library waarmee je een verbinding kan maken met een API. In dit geval heb ik dus deze library gebruikt, want een package gebruiken is dan overbodig. 
+
+Door een GET request te sturen naar de server kan je data verkrijgen. Alleen is deze data nog niet omgezet in een format dat te lezen is. Dus deze data moet je gaan omzetten in JSON. JSON staat voor JavaScript Object Notation. Dit is een makkelijk leesbaar formaat en ook vaak wordt gebruikt voor communicatie tussen de server en de webpagina die moet laden.
 
 ## API implementeren in onze project
+
+Dit is hoe ik het eerst had gedaan:
+
+```javascript
+fetch(api_url)
+        .then(function(response) {
+	// console.log(response)
+	return response.json()
+	})
+       .then(function(json) {
+	//taking the list of json pickuplines and putting them in a variable
+	let pickupLines = json
+	//here I choose which pickupline I want to use. the list consists out of an array so I picked an object within    that array
+	//random picker for array
+	console.log('pickupline length is: ', pickupLines.length)
+	let randomLine = Math.floor(Math.random() * pickupLines.length - 1)
+	let myLine = pickupLines[randomLine]
+	//here I take the key value from the object. tweet is the pickupline from that object
+	let temp = myLine.tweet
+	console.log('pickupline is ', temp)
+```
+
+Ik heb de code opnieuw geschreven, omdat ik eers van [node-fetch](https://www.npmjs.com/package/node-fetch) gebruik maakte. Laurens had mij verteld dat er een standaard library was ingebouwd in NodeJS om data op te kunnen halen van een API. Gebruik maken van een package is dan overbodig.
 
 Dit is hoe ik het heb gedaan:
 
@@ -180,3 +205,7 @@ const router = express.Router()
 const bruteforceCheck = require('../config/ratelimiter')
 router.post('/login', bruteforceCheck.loginLimiter, auth.doLogin)
 ```
+
+### Sources
+
+JSON. (z.d.). JSON. Geraadpleegd op 13 april 2020, van https://www.json.org/json-en.html
