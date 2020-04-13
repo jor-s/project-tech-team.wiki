@@ -17,4 +17,4 @@ Jordy : [API](Technical-Research#API), [Ratelimiter](Technical-Research#Ratelimi
 
 Giovanni :
 
-Chun :
+Chun : [Password hashing](Technical-Research#password-security-and-hashing), [Express-validation](Techinical-Research#express-validator)
