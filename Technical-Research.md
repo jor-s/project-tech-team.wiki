@@ -8,6 +8,40 @@ Met hashen van een password, wordt er eigenlijk bedoel dat je de wachtwoord die 
 ### Hoe werkt het hashen van een wachtwoord?
 Omdat we het over wachtwoorden hebben, mogen hashes in de database vanuit veiligheids redenen nooit met elkaar overeenkomen. Wat daarvoor bedacht is, is dat wachtwoorden eerst gesalt worden en dan gehashed. Salt krijgt in deze context dus de rol om een bepaalde stuk informatie te combineren met het wachtwoord en deze dan wordt gehashed. Wat er vaak gebruikt wordt is dat bijvoorbeeld de username en password gesalt wordt en van daar uit alles gehashed wordt, waardoor er bijna altijd een unieke hash uit komt. Dit zorgt ervoor dat een hacker elke hash indivdueel moet hacken als er meerdere gebruikers zijn die bijv 123456 als wachtwoord gebruiken.
 
+## Implementeren in het project
+
+Hash en salt van een wachtwoord die door de gebruiker wordt opgegeven.
+```javascript
+	bcrypt.genSalt(saltRounds, (err, salt) => { //generate salt rounds
+		bcrypt.hash(password, salt, (err, hash) => { //Hash the password from req.body.password
+
+			let newUser = new User({
+				name: req.body.name,
+				email: req.body.email,
+				password: hash
+			})
+
+			newUser.save((err) => {
+				if (err) {
+					return err(err)
+				} else {
+					console.log('registerd info: ' + newUser)
+					console.log('has been added')
+					res.render('login')
+				}
+			})
+		})
+	})
+```
+
+Compare de hashed wachtwoord vanuit de database en compare deze met de gebruiker opgegeven wachtwoord.
+```javascript
+UserSchema.methods.comparePassword = function (password) {
+	return bcrypt.compareSync(password, this.password)
+}
+```
+
+
 ![fig1](https://user-images.githubusercontent.com/45426792/78803186-f89ce380-79be-11ea-8973-70a72a2e229a.JPG)
 
 
