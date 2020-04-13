@@ -131,9 +131,8 @@ Dit is hoe ik het heb gedaan:
 						preferences: userPreference,
 						hobby: userHobby
 					}
-				}, {
-					useFindAndModify: false
-				}, function (err) {
+				},
+				function (err) {
 					if (err) {
 						console.log('something went wrong when i tried to update: ', err)
 					} else {
