@@ -46,6 +46,50 @@ UserSchema.methods.comparePassword = function (password) {
 ### Bronnen
 * Hoe werkt encryptie en hashing? (z.d.). Geraadpleegd op 8 april 2020, van https://www.byte.nl/kennisbank/onderhoud/gegevens-beveiligen-met-encryptie-en-hashing
 
+# Express-validator
+Express-validator is een stukje middelware voor express op Node,js, je kan express-validator gebruiken om user input te valideren.
+
+## implementeren van Express-validator
+```javascript
+const errors = validationResult(req).mapped()
+	if (Object.keys(errors).length>0) {
+		res.render('register', {
+			user: req.user,
+			errors: errors
+		})
+	} else {
+		bcrypt.genSalt(saltRounds, (err, salt) => { //generate salt rounds
+			bcrypt.hash(password, salt, (err, hash) => { //Hash the password from req.body.password
+				console.log('Hashing')
+				let newUser = new User({
+					name: req.body.name,
+					email: req.body.email,
+					password: hash
+				})
+
+				newUser.save((err) => {
+					if (err) {
+						return err(err)
+					} else {
+						console.log('registerd info: ' + newUser)
+						console.log('has been added')
+						res.render('login')
+					}
+				})
+			})
+		})
+	}
+```
+
+```javascript
+router.post('/register', [
+	check('name').isLength({ min: 1 }).withMessage('Please fill in your name'),
+	check('email').isEmail().withMessage('This is not a valid email'),
+	check('password').isLength({ min: 5 }).withMessage('Please use a minimum of 5 characters for your password'),
+	check('passwordcheck', 'Password does not match').custom((value, {req}) => req.body.password2 === req.body.password)],
+auth.doRegister)
+```
+
 # API
 ## Wat is een API?
 
