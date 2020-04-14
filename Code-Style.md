@@ -1,8 +1,8 @@
+# Code Style
+
+Tijdens het teamproject hadden we besloten om geen gebruik te maken van semicolons. Als je wat in quotes wil plaatsen moet je gebruik maken van single quotes (''). Wanneer je een indentation plaatst in de code, doe je nu 2 spaties omdat het beter leest. Ook geeft de linter een error als je gebruik maakt van vars. We gebruiken geen vars, omdat het een probleem kan veroorzaken met betrekking tot globale scope. Als je gebruik maakt van decimalen zoals 0.5 en 0.36 etc. dan zal linter aangeven dat je .5 en 0.36 moet gebruiken.
+
 # Linters
-
-## Code Style
-
-Tijdens het teamproject hadden we besloten om geen gebruik te maken van semicolons. Als je wat in quotes wil plaatsen moet je gebruik maken van single quotes (''). Wanneer je een indentation plaatst in de code, doe je nu 2 spaties omdat het beter leest. Ook geeft de linter een error als je gebruik maakt van vars. We gebruiken geen vars, omdat het een probleem kan veroorzaken met betrekking tot globale scope. 
 
 ## [ESLint](https://eslint.org)
 ```json
@@ -46,7 +46,6 @@ Tijdens het teamproject hadden we besloten om geen gebruik te maken van semicolo
     "rules": {
         "indentation": "tab",
         "number-leading-zero": "never",
-        "no-descending-specificity": null
     }
 }
 ```
