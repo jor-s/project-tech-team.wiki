@@ -1,5 +1,9 @@
 # Linters
 
+## Code Style
+
+Tijdens het teamproject hadden we besloten om geen gebruik te maken van semicolons. Als je wat in quotes wil plaatsen moet je gebruik maken van single quotes (''). Wanneer je een indentation plaatst in de code, doe je nu 2 spaties omdat het beter leest. Ook geeft de linter een error als je gebruik maakt van vars. We gebruiken geen vars, omdat het een probleem kan veroorzaken met betrekking tot globale scope. 
+
 ## [ESLint](https://eslint.org)
 ```json
 "eslintIgnore": [
@@ -14,10 +18,6 @@
     "node": true
     },
     "extends": "eslint:recommended",
-    "globals": {
-        "Atomics": "readonly",
-        "SharedArrayBuffer": "readonly"
-    },
     "parserOptions": {
         "ecmaVersion": 2018
     },
