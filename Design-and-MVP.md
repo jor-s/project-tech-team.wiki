@@ -1,5 +1,5 @@
 #Minimum Viable Product (MVP)
-Wij hebben als team ervoor gekozen om de app te creëeren vanaf scratch. Hierbij zijn er meerdere functionaliteiten die er in moeten.
+Wij hebben als team ervoor gekozen om de app te creëeren vanaf scratch. Hierbij zijn er meerdere functionaliteiten die er in moeten. Het enige wat we hebben gerecycled is de HTML/CSS van Azam.
 
 ## Functionaliteiten
 * Express applicatie
@@ -14,13 +14,38 @@ Wij hebben als team ervoor gekozen om de app te creëeren vanaf scratch. Hierbij
 * Express validation
 * Account info aanpassen
 * Foto uploaden
-* Liked en disliked users showen
-* Connect met een API en daar een pickup line vanuit kiezen
+* Liked en disliked users laten zien
+* Verbind met een API en daar een pickup line vanuit kiezen
 
 ## Job Story's
-* When I want to get to know someone online, I want to create a profile on the dating app and log in with it. So that I can comfortably create my user profile.
-* As a user of the dating site, I want to be able to tell other's my interests, so other users can get to know me better and result in better matches.
-* As a user I would like to be able to tell something about myself so that more people can get to know me.
+Giovanni: When I'm Looking at someone's profile, I want to see that persons interests, So I can decide to like or dislike that person.
+Azam: When I want to get to know someone online, I want to create a profile on the dating app and log in with it. So that I can comfortably create my user profile.
+Chun: As a user of the dating site, I want to be able to tell others my interests, so other users can get to know me better and result in better matches.
+Jordy: As a user I would like to be able to tell something about myself so that more people can get to know me.
+
+## Requirements list
+We have divided our job stories into small functionalities. These functionalities will be presented in a list view below:
+
+- Responsive app
+Making an app that works on desktop/laptop/smartphone
+
+- Register/Log in
+The user can create an account. The user can then log in with this account with the given email and password
+
+- MongoDB Cloud Database
+The user credentials will be stored in a cluster on MongoDB Atlas.
+
+- Encryption
+The user login password will be encrypted in the database for security reasons.
+
+- Profiles
+The user will be able to edit his/her profile. The user also can see his own profile.
+
+- Like/dislike users
+If the user fancies another user, he can like that profile. If he doesn't, he can dislike it. He can also see which users he has liked or disliked.
+
+
+
 
 ## Design 
 ![style](https://user-images.githubusercontent.com/45426792/79072425-45dfc480-7ce1-11ea-8491-d99ad04ad846.png)
