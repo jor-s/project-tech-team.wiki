@@ -47,7 +47,10 @@ UserSchema.methods.comparePassword = function (password) {
 * Hoe werkt encryptie en hashing? (z.d.). Geraadpleegd op 8 april 2020, van https://www.byte.nl/kennisbank/onderhoud/gegevens-beveiligen-met-encryptie-en-hashing
 
 # Express-validator
-Express-validator is een stukje middelware voor express op Node,js, je kan express-validator gebruiken om user input te valideren.
+Express-validator is een stukje middelware voor express op Node,js, je kan express-validator gebruiken om user input te valideren. Het gebruik van Express-validator zorgt ervoor dat je bijvoorbeeld bij het maken van een account zeker weet dat gebruikers geen andere dingen mee naar je database sturen die ervoor kunnen zorgen dat je database bijvoorbeeld gehacked wordt. 
+
+## Alternatieven
+Een alternatief die ik voor Express-validator govonden heb is 'Validator', maar ik heb toch gekozen voor Express-validator, omdat deze middelware bij express hoort en is daarom naar mijn mening beter om Express-validator te gebruiken bij een express app.
 
 ## implementeren van Express-validator
 ```javascript
