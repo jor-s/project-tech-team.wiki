@@ -98,6 +98,8 @@ auth.doRegister)
 
 API staat voor 'Application Programming Interface'. Een API bevat allerlei resources. Het kan afbeeldingen, tekst, data en nog meer bevatten. In onze project wil ik verbinding kunnen maken met een pickup-line API voor spicy pickup lines 🌶️. Na wat gegoogled te hebben, vond ik [deze website](https://pebble-pickup.herokuapp.com/). Dit is een website waar pickup lines worden opgeslagen.
 
+![pickupline api web page](https://i.imgur.com/ZvKSuJi.png)
+
 ## Hoe pak ik data van een API?
 
 Je kan data krijgen door dit aan te vragen op de site. Dit kan op meerdere manieren. Je kan met [node-fetch](https://www.npmjs.com/package/node-fetch) werken maar daar moet je een package voor downloaden dan. NodeJS heeft een eigen library waarmee je een verbinding kan maken met een API. In dit geval heb ik dus deze library gebruikt, want een package gebruiken is dan overbodig. 
