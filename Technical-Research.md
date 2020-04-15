@@ -208,3 +208,20 @@ router.post('/login', bruteforceCheck.loginLimiter, auth.doLogin)
 ### Sources
 
 JSON. (z.d.). JSON. Geraadpleegd op 13 april 2020, van https://www.json.org/json-en.html
+
+# Deploying a Node.js App to Heroku		
+> Heroku makes it easy to deploy and scale Node.js applications. Run any recent version of Node.js. Deploy apps in seconds using dependency caching.
+
+## Set up
+
+Om een Node.js app te deployen naar heroku is het nodig om de Heroku CLI te installeren.
+> You use the CLI to manage and scale your applications, provision add-ons, view your application logs, and run your application locally.
+
+Als het installeren gelukt is kan de command `heroku` gebruikt worden in de terminal.
+
+Met de command `heroku login` word jouw Heroku account aan de CLI gekoppeld. 
+> This authentication is required for both the heroku and git commands to work correctly.
+
+## Sources
+- [Getting Started on Heroku with Node.js](https://devcenter.heroku.com/articles/getting-started-with-nodejs?singlepage=true)(z.d.). Geraadpleegd op 14 april 2020
+- [Deploying Node.js Apps on Heroku.](https://devcenter.heroku.com/articles/deploying-nodejs)(z.d.). Geraadpleegd op 14 april 2020
