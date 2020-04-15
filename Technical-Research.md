@@ -218,7 +218,7 @@ JSON. (z.d.). JSON. Geraadpleegd op 13 april 2020, van https://www.json.org/json
 - Een gratis Heroku account
 - De Heroku CLI
 
-## `package.json`
+## package.json
 Heroku heeft een `package.json` nodig om de dependencies te installeren die gebruikt worden door de app. 
 
 ### De versie van node
@@ -230,6 +230,9 @@ De documentatie van heroku geeft aan de versie van node in de `package.json` te 
 ```
 ### Start Script
 Om te bepalen hoe de app moet starten zoekt heroku eerst naar een Procfile. Als deze niet aanwezig is zal heroku het proces te starten via het standaard start script in de `package.json`.
+Procfile:```
+web: node app.js
+```
 
 ## Deployen naar Heroku
 Het is nodig om naar de juiste folder te navigeren of te opnenen met de CLI.
