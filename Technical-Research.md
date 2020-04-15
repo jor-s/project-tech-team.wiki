@@ -229,7 +229,7 @@ De documentatie van heroku geeft aan de versie van node in de `package.json` te 
   },
 ```
 ### Start Script
-Om te bepalen hoe de app moet starten zoekt heroku eerst naar een Procfile. Als deze niet aanwezig is zal heroku het proces te starten via het standaard start script in de `package.json`.
+Om te bepalen hoe de app moet starten zoekt heroku eerst naar een Procfile. Als deze niet aanwezig is zal heroku het proces te starten via het standaard start script in de `package.json`.		
 Procfile:
 ```
 web: node app.js
