@@ -9,3 +9,5 @@
   - [Express-Validator](Technical-Research#express-validator)
   - [API](Technical-Research#API)
   - [Ratelimiter](Technical-Research#Ratelimiter)
+  - [Deploying](Technical-Research#Deploying-a-Node.js-App-to-Heroku)
+

@@ -43,7 +43,7 @@ UserSchema.methods.comparePassword = function (password) {
 }
 ```
 
-### Bronnen
+### Sources
 * Hoe werkt encryptie en hashing? (z.d.). Geraadpleegd op 8 april 2020, van https://www.byte.nl/kennisbank/onderhoud/gegevens-beveiligen-met-encryptie-en-hashing
 
 # Express-validator
@@ -212,16 +212,41 @@ JSON. (z.d.). JSON. Geraadpleegd op 13 april 2020, van https://www.json.org/json
 # Deploying a Node.js App to Heroku		
 > Heroku makes it easy to deploy and scale Node.js applications. Run any recent version of Node.js. Deploy apps in seconds using dependency caching.
 
-## Set up
+## Benodigdheden
+- Node.js & npm geïnstalleerd.
+- Een bestaande Node.js app.
+- Een gratis Heroku account
+- De Heroku CLI
 
-Om een Node.js app te deployen naar heroku is het nodig om de Heroku CLI te installeren.
-> You use the CLI to manage and scale your applications, provision add-ons, view your application logs, and run your application locally.
+## `package.json`
+Heroku heeft een `package.json` nodig om de dependencies te installeren die gebruikt worden door de app. 
 
-Als het installeren gelukt is kan de command `heroku` gebruikt worden in de terminal.
+### De versie van node
+De documentatie van heroku geeft aan de versie van node in de `package.json` te devineren die overeenkomt met de runtime waarmee ontwikkeld en getest word.
+```json
+"engines": {
+    "node": "10.x"
+  },
+```
+### Start Script
+Om te bepalen hoe de app moet starten zoekt heroku eerst naar een Procfile. Als deze niet aanwezig is zal heroku het proces te starten via het standaard start script in de `package.json`.
 
-Met de command `heroku login` word jouw Heroku account aan de CLI gekoppeld. 
-> This authentication is required for both the heroku and git commands to work correctly.
+## Deployen naar Heroku
+Het is nodig om naar de juiste folder te navigeren of te opnenen met de CLI.
+Om de app te deployen naar heroku moet je ingelogd zijn op de heroku CLI:
+```zsh
+$ heroku login
+```
+Om een app aan te maken word de command `$ heroku create <app naam>` gebruikt.
+Als de app naam niet word ingevuld gebruikt heroku een random naam voor de app.
 
-## Sources
+Met het volgende command word de app naar heroku gepushed:
+```zsh
+$ git push heroku master
+```
+Om de app te openen in een browser word de command `$ heroku open` gebruikt.
+
+### Sources
 - [Getting Started on Heroku with Node.js](https://devcenter.heroku.com/articles/getting-started-with-nodejs?singlepage=true)(z.d.). Geraadpleegd op 14 april 2020
 - [Deploying Node.js Apps on Heroku.](https://devcenter.heroku.com/articles/deploying-nodejs)(z.d.). Geraadpleegd op 14 april 2020
+
