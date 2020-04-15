@@ -13,6 +13,6 @@
 
 Jordy : [API](Technical-Research#API), [Ratelimiter](Technical-Research#Ratelimiter)
 
-Giovanni : [Deployment](Technical-Research#Deploying-a-Node.js-App-to-Heroku)
+Giovanni : [Deployment](Technical-Research#deploying-a-nodejs-app-to-heroku)
 
 Chun : [Password hashing](Technical-Research#password-security-and-hashing), [Express-validator](Technical-Research#express-validator)

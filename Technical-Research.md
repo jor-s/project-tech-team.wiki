@@ -250,7 +250,9 @@ Met het volgende command word de app naar heroku gepushed:
 $ git push heroku master
 ```
 Om de app te openen in een browser word de volgende command gebruikt 
-```$ heroku open```
+```
+$ heroku open
+```
 
 ### Sources
 - [Getting Started on Heroku with Node.js](https://devcenter.heroku.com/articles/getting-started-with-nodejs?singlepage=true) (z.d.). Geraadpleegd op 14 april 2020
