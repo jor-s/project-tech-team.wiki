@@ -249,9 +249,10 @@ Met het volgende command word de app naar heroku gepushed:
 ```zsh
 $ git push heroku master
 ```
-Om de app te openen in een browser word de command `$ heroku open` gebruikt.
+Om de app te openen in een browser word de volgende command gebruikt 
+```$ heroku open```
 
 ### Sources
-- [Getting Started on Heroku with Node.js](https://devcenter.heroku.com/articles/getting-started-with-nodejs?singlepage=true)(z.d.). Geraadpleegd op 14 april 2020
-- [Deploying Node.js Apps on Heroku.](https://devcenter.heroku.com/articles/deploying-nodejs)(z.d.). Geraadpleegd op 14 april 2020
+- [Getting Started on Heroku with Node.js](https://devcenter.heroku.com/articles/getting-started-with-nodejs?singlepage=true) (z.d.). Geraadpleegd op 14 april 2020
+- [Deploying Node.js Apps on Heroku.](https://devcenter.heroku.com/articles/deploying-nodejs) (z.d.). Geraadpleegd op 14 april 2020
 
